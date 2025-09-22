@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aurum AI - Gold & Silver Marketplace</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              'brand-purple': '#1a103c',
+              'brand-dark': '#100a26',
+              'brand-gold': {
+                'DEFAULT': '#d4af37',
+                'light': '#f0c43e',
+                'dark': '#b89b31'
+              },
+              'brand-silver': {
+                'DEFAULT': '#c0c0c0',
+                'light': '#e0e0e0',
+                'dark': '#a9a9a9'
+              }
+            }
+          }
+        }
+      }
+    </script>
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://aistudiocdn.com/react@^19.1.1/",
+    "react": "https://aistudiocdn.com/react@^19.1.1",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.1.1/",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.20.0",
+    "react-dom": "https://aistudiocdn.com/react-dom@^19.1.1"
+  }
+}
+</script>
+<style>
+      @media print {
+        body > #root {
+          display: none;
+        }
+        #printable-container {
+          display: block;
+        }
+         @page {
+          size: A4;
+          margin: 20mm;
+        }
+      }
+    </style>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body class="bg-brand-dark">
+    <div id="root"></div>
+    <div id="printable-container" class="hidden"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>

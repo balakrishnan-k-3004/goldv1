@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Copy of Aurum AI - Gold & Silver Marketplace",
+  "description": "A sophisticated marketplace for buying and selling old gold and silver, featuring AI-powered image validation and secure OTP verification for all transactions.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
